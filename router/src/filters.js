@@ -9,7 +9,7 @@ export function thinkStripper() {
   let inThink = false;
   let pending = '';
   const OPEN = /<think(?:ing)?>/i;
-  const CLOSE = /<\/think(?:ing)?>/i;
+  const CLOSE = /<\/thinking>/i;
   return {
     push(text) {
       const out = [];
